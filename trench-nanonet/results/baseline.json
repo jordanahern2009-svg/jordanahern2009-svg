@@ -1,0 +1,191 @@
+{
+ "args": {
+  "bars": "data/bars",
+  "tp": 4,
+  "sl": 2,
+  "horizon": 300,
+  "latency": 1,
+  "min_ev": 0.15,
+  "stake": 0.1,
+  "train_days": 7,
+  "every": 10,
+  "out": "results/baseline.json"
+ },
+ "total": {
+  "trades": 6275,
+  "win_rate": 0.4402,
+  "breakeven_win_rate": 0.3333,
+  "pnl_$": 30.72,
+  "avg_$_per_trade": 0.0049,
+  "worst_drawdown_$": 4.56,
+  "longs": 2028,
+  "edge_vs_random_per_trade_$": 9e-05,
+  "edge_t_stat": 0.06
+ },
+ "per_day": [
+  {
+   "day": 7,
+   "trades": 486,
+   "win_rate": 0.4383,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 4.41,
+   "avg_$_per_trade": 0.0091,
+   "worst_drawdown_$": 2.1,
+   "longs": 204
+  },
+  {
+   "day": 8,
+   "trades": 406,
+   "win_rate": 0.4557,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 2.94,
+   "avg_$_per_trade": 0.0072,
+   "worst_drawdown_$": 0.79,
+   "longs": 168
+  },
+  {
+   "day": 9,
+   "trades": 289,
+   "win_rate": 0.5087,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 0.19,
+   "avg_$_per_trade": 0.0007,
+   "worst_drawdown_$": 0.45,
+   "longs": 141
+  },
+  {
+   "day": 10,
+   "trades": 349,
+   "win_rate": 0.4585,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": -0.68,
+   "avg_$_per_trade": -0.002,
+   "worst_drawdown_$": 1.99,
+   "longs": 169
+  },
+  {
+   "day": 11,
+   "trades": 422,
+   "win_rate": 0.4242,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": -1.23,
+   "avg_$_per_trade": -0.0029,
+   "worst_drawdown_$": 3.69,
+   "longs": 180
+  },
+  {
+   "day": 12,
+   "trades": 407,
+   "win_rate": 0.4595,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 1.59,
+   "avg_$_per_trade": 0.0039,
+   "worst_drawdown_$": 2.26,
+   "longs": 178
+  },
+  {
+   "day": 13,
+   "trades": 374,
+   "win_rate": 0.4679,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 3.53,
+   "avg_$_per_trade": 0.0094,
+   "worst_drawdown_$": 1.02,
+   "longs": 134
+  },
+  {
+   "day": 14,
+   "trades": 399,
+   "win_rate": 0.4687,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 2.64,
+   "avg_$_per_trade": 0.0066,
+   "worst_drawdown_$": 1.3,
+   "longs": 142
+  },
+  {
+   "day": 15,
+   "trades": 540,
+   "win_rate": 0.4148,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 2.6,
+   "avg_$_per_trade": 0.0048,
+   "worst_drawdown_$": 2.67,
+   "longs": 164
+  },
+  {
+   "day": 16,
+   "trades": 651,
+   "win_rate": 0.4178,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 6.71,
+   "avg_$_per_trade": 0.0103,
+   "worst_drawdown_$": 1.73,
+   "longs": 149
+  },
+  {
+   "day": 17,
+   "trades": 615,
+   "win_rate": 0.4163,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 3.17,
+   "avg_$_per_trade": 0.0052,
+   "worst_drawdown_$": 1.8,
+   "longs": 93
+  },
+  {
+   "day": 18,
+   "trades": 468,
+   "win_rate": 0.4252,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 2.73,
+   "avg_$_per_trade": 0.0058,
+   "worst_drawdown_$": 1.54,
+   "longs": 115
+  },
+  {
+   "day": 19,
+   "trades": 449,
+   "win_rate": 0.4232,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 0.58,
+   "avg_$_per_trade": 0.0013,
+   "worst_drawdown_$": 2.06,
+   "longs": 96
+  },
+  {
+   "day": 20,
+   "trades": 420,
+   "win_rate": 0.4476,
+   "breakeven_win_rate": 0.3333,
+   "pnl_$": 1.54,
+   "avg_$_per_trade": 0.0037,
+   "worst_drawdown_$": 1.75,
+   "longs": 95
+  }
+ ],
+ "features": [
+  "ret_1s",
+  "ret_5s",
+  "ret_15s",
+  "ret_30s",
+  "ret_60s",
+  "ret_120s",
+  "ret_300s",
+  "rv_30s",
+  "rv_60s",
+  "rv_300s",
+  "imb_5s",
+  "imb_30s",
+  "imb_120s",
+  "act_10s",
+  "act_60s",
+  "vol_60s_rel",
+  "to_hi_60s",
+  "to_lo_60s",
+  "to_hi_300s",
+  "to_lo_300s",
+  "tod_sin",
+  "tod_cos"
+ ]
+}

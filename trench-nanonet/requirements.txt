@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+# GPU training (desktop): pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.3
+onnx>=1.16
+# luck-vs-edge check on backtest P&L
+tokio-ai
